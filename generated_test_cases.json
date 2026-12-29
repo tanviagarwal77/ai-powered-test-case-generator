@@ -1,0 +1,86 @@
+[
+    {
+        "testcase_id": "TC01",
+        "test_scenario": "Valid Login",
+        "test_type": "positive",
+        "preconditions": [
+            "User has an active account"
+        ],
+        "test_steps": [
+            "Navigate to the login page of the ecommerce site.",
+            "Enter a valid email address and password in the provided fields.",
+            "Click on the 'Login' button."
+        ],
+        "expected_result": "User is successfully redirected to the dashboard"
+    },
+    {
+        "testcase_id": "TC02",
+        "test_scenario": "Invalid Password",
+        "test_type": "negative",
+        "preconditions": [
+            "User has an active account"
+        ],
+        "test_steps": [
+            "Navigate to the login page of the ecommerce site.",
+            "Enter a valid email address and incorrect password in the provided fields.",
+            "Click on the 'Login' button."
+        ],
+        "expected_result": "An error message indicating incorrect password is displayed"
+    },
+    {
+        "testcase_id": "TC03",
+        "test_scenario": "Empty Email, Valid Password",
+        "test_type": "negative",
+        "preconditions": [
+            "User has an active account"
+        ],
+        "test_steps": [
+            "Navigate to the login page of the ecommerce site.",
+            "Enter a valid password and empty email in the provided fields.",
+            "Click on the 'Login' button."
+        ],
+        "expected_result": "An error message indicating required field for email is displayed"
+    },
+    {
+        "testcase_id": "TC04",
+        "test_scenario": "Empty Email, Empty Password",
+        "test_type": "negative",
+        "preconditions": [
+            "User has an active account"
+        ],
+        "test_steps": [
+            "Navigate to the login page of the ecommerce site.",
+            "Enter empty email and password in the provided fields.",
+            "Click on the 'Login' button."
+        ],
+        "expected_result": "An error message indicating required field for both email and password is displayed"
+    },
+    {
+        "testcase_id": "TC05",
+        "test_scenario": "Boundary Email Length",
+        "test_type": "positive",
+        "preconditions": [
+            "User has an active account"
+        ],
+        "test_steps": [
+            "Navigate to the login page of the ecommerce site.",
+            "Enter a valid email address and password in the provided fields, ensuring it is within boundary length restrictions.",
+            "Click on the 'Login' button."
+        ],
+        "expected_result": "User is successfully redirected to the dashboard"
+    },
+    {
+        "testcase_id": "TC06",
+        "test_scenario": "Boundary Password Length",
+        "test_type": "positive",
+        "preconditions": [
+            "User has an active account"
+        ],
+        "test_steps": [
+            "Navigate to the login page of the ecommerce site.",
+            "Enter a valid email address and password in the provided fields, ensuring it is within boundary length restrictions.",
+            "Click on the 'Login' button."
+        ],
+        "expected_result": "User is successfully redirected to the dashboard"
+    }
+]
