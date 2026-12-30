@@ -1,0 +1,40 @@
+
+[
+  {
+    "testcase_id": "TC001",
+    "test_scenario": "Valid Login",
+    "test_type": "positive",
+    "test_steps": [
+      "Navigate to the login page",
+      "Enter test@example.com in the email field",
+      "Enter Password123 in the password field",
+      "Click the Login button"
+    ],
+    "expected_result": "Login successful!"
+  },
+  {
+    "testcase_id": "TC002",
+    "test_scenario": "Invalid Email",
+    "test_type": "negative",
+    "test_steps": [
+      "Navigate to the login page",
+      "Enter wrong@example.com in the email field",
+      "Enter Password123 in the password field",
+      "Click the Login button"
+    ],
+    "expected_result": "Invalid email or password"
+  },
+  {
+    "testcase_id": "TC003",
+    "test_scenario": "Invalid Password",
+    "test_type": "negative",
+    "test_steps": [
+      "Navigate to the login page",
+      "Enter test@example.com in the email field",
+      "Enter wrong123 in the password field",
+      "Click the Login button"
+    ],
+    "expected_result": "Invalid email or password"
+  }
+]
+    

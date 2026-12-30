@@ -4,3 +4,14 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+# Node.js dependencies
+node_modules/
+
+# Playwright generated files
+playwright-report/
+test-results/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
