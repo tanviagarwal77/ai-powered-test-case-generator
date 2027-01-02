@@ -66,7 +66,7 @@ Each generated test case contains:
 ## 6. Project Structure
 
 ```text
-day01-llm-fundamentals/
+llm-fundamentals/
 │
 ├── first_llm_app.py
 ├── test_validation.py
@@ -91,7 +91,7 @@ day01-llm-fundamentals/
 
 ```bash
 git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd day01-llm-fundamentals
+cd llm-fundamentals
 ```
 
 ### Step 2: Create a virtual environment
